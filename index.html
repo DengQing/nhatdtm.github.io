@@ -1,684 +1,666 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Nhat Dang Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhat Dang Portfolio</title>
+  <meta name="description" content="Portfolio of Dang Thanh Minh Nhat, Analytics Engineer in Ho Chi Minh City: Power BI semantic models, SQL, Python and AI-assisted automation across real estate, e-commerce, tech and BPO.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nhat Dang Portfolio">
+  <meta property="og:description" content="Analytics Engineer in Ho Chi Minh City: Power BI semantic models, SQL, Python and AI-assisted automation.">
+  <meta property="og:url" content="https://dengqing.github.io/nhatdtm.github.io/">
+  <meta property="og:image" content="https://dengqing.github.io/nhatdtm.github.io/assets/images/nhat_1.png">
+  <link rel="canonical" href="https://dengqing.github.io/nhatdtm.github.io/">
+  <meta name="theme-color" content="#0a1525">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
+  <script>
+    /* Dark is the default (set on <html>); a saved choice from the toggle overrides it. */
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 
-    <link rel="stylesheet" href="css/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,500&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=20">
+  <script src="js/site.js?v=20" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><span class="sky-field"><span class="sky-stars"></span></span><span class="sky-glow"></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#home-section">Nhat Dang Thanh Minh</a>
 
+      <nav class="site-nav" aria-label="Primary" data-nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+        <ul class="nav-list" id="nav-menu">
+          <li><a class="nav-link" href="#home-section">Home</a></li>
+          <li><a class="nav-link" href="#about-section">About</a></li>
+          <li><a class="nav-link" href="#skills-section">Skills</a></li>
+          <li><a class="nav-link" href="#resume-section">Resume</a></li>
+          <li><a class="nav-link" href="#project-section">Projects</a></li>
+          <li><a class="nav-link" href="#contact-section">Contact</a></li>
+        </ul>
+      </nav>
 
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme" data-theme-toggle>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+    </div>
+  </header>
 
-<style>
+  <main id="main">
 
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
-</style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Nhat Dang Thanh Minh</a> 
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/nhat_1.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Minh Nhat</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Data Analyst  ',
-						'Sales Man  ',
-						'Market Research   ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>"Discipline Will Take You To Places Motivation Can't"</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/nhatdang3009" class="btn btn-primary py-3 px-4">LinkedIn</a> 
-							<a href="https://www.kaggle.com/nhatminhdang" class="btn btn-white btn-outline-white py-3 px-4">Kaggle</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about_me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Dang Thanh Minh Nhat</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Mid-Level Data Analyst</span></p>
-										<p><span class="title-s">Experience: </span> <span>2 Years</span></p>
-										<p><span class="title-s">Address: </span> <span>Ho Chi Minh, Viet Nam</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>SQL</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>PYTHON</span> <span class="pull-right">65%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 65%" aria-valuenow="65" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Data Visualization</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Statistical Analysis</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Excel</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>With nearly 2 years of experience in the field of data analytics, accompanied by a bachelor's degree in business administration. 
-									Proficient in data analysis, statistical analysis, customer behaviour analysis &amp; with a litte in machine learning. 
-									Demonstrate success completing high-impact projects.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Data Analytics &amp; Market Research</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, FMCG &amp; Marketing</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of Business Administration </span></li>
-									<li class="d-flex"><span>Language:</span> <span>Vietnamese &amp; English</span></li>
-									<li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, SQL &amp; Excel</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span> BRD, UML, CRM, Python, Git, JIRA, Google Analytics &amp; Design</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography, Teaching</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="20">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://www.linkedin.com/in/nhatdang3009/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Over 2 years, my data analytics experience has honed my ability to draw meaningful insights from complex data sets, using statistical methods and tools, cutting edge to drive informed decision-making for business growth across multiple industries.</p>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text reveal stagger">
+          <p class="eyebrow">Hello!</p>
+          <h1 class="display" id="hero-title">I'm <span class="marker">Minh Nhat</span></h1>
+          <p class="hero-roles" data-roles="Analytics Engineer|Power BI Developer|AI &amp; Automation">
+            <span class="roles-static">Analytics Engineer <span class="sep" aria-hidden="true">·</span> Power BI Developer <span class="sep" aria-hidden="true">·</span> AI &amp; Automation</span>
+            <button class="roles-toggle" type="button" aria-label="Pause role animation" data-roles-toggle>
+              <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+              <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+            </button>
+            <span class="roles-anim" aria-hidden="true"><span class="roles-word"></span><span class="roles-caret"></span></span>
+          </p>
+          <blockquote class="hero-quote"><p>“Let the data speak before we decide.”</p></blockquote>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1SJHwd9_6Qhz3dosIJrnzWedL1u-1zfvN/view?usp=sharing">Download CV</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/nhatdang3009/">LinkedIn</a>
           </div>
         </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-			
-			
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date"> May 2024 - Present</span>
-						<h2>Marketplace Growth Specialist</h2>
-						<span class="position">GRAB</span>
-						<p class="mt-4">
-							Grab is Southeast Asia’s leading super app, providing transport, food, and digital payment services across 8 countries, with a mission to improve daily convenience and drive financial inclusion. 
-							<ul>
-								<li>Optimized GrabFood campaigns, achieving a 12% MoM increase in orders and improved ROAS through continuous performance tracking.</li>
-								<li>Developed Power BI dashboards to automate reporting, cutting manual work by 60% and improving data visibility.</li>
-							
-								<li>Collaborated with Data Scientists and cross-functional teams to manage daily ETL data processes and resolve marketplace issues.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date"> Oct 2023 - Apr 2024</span>
-						<h2>Junior Data Analyst</h2>
-						<span class="position">Transcosmos Vietnam</span>
-						<p class="mt-4">
-							Transcosmos Vietnam is a subsidiary of the Transcosmos Inc., a global outsourcing company, offering a range of services including customer support, digital marketing, and IT outsourcing solutions to clients in Vietnam and beyond. 
-							<ul>
-								<li>Achieved a 95% accuracy rate in KPI ranking for employees, utilizing advanced analytics techniques.</li>
-								<li>Forecasted volumes with 90% accuracy by analyzing historical data trends.</li>
-								<li>Produced comprehensive productivity/quality reports resulting in a 20% increase in productivity and a 15% improvement in quality metrics.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Mar 2023 - Sep 2023</span>
-						<h2>Data Analyst - Management Trainee</h2>
-						<span class="position">FPT Software</span>
-						<p class="mt-4">FPT Software is a leading global technology company providing IT services, digital transformation solutions, and outsourcing services to businesses worldwide. 
-							<ul>
-								<li>Conducted in-depth data validation on customer data, ensuring 70% accuracy and reliability.</li>
-								<li>Merged data with existing datasets, resulting in an 80% reduction in data errors.</li>
-								<li>Created data modeling standards and procedures, enhancing data analysis efficiency by 20%.</li>
-								<li>Successfully with 2 projects: Automotive and FMCG, achieving a 92% completion rate over 2 months.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2023-2024</span>
-    					<h2>Certificate of Data Analytics</h2>
-    					<span class="position">Unigap Training Course In Vietnam</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-				<!-- <div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2023-2024</span>
-    					<h2>Certificate of Data Analytics</h2>
-    					<span class="position">Unigap Training Course In Vietnam</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div> -->
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2019-2023</span>
-    					<h2>Bachelor of Business Administration </h2>
-    					<span class="position">University of Finance – Marketing</span>
-    					<p class="mt-4">Grade: 3.31/4.00</p>
-    				</div>
-				</div>
-    		</div>
-
-			<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<!-- <p><a href="https://drive.google.com/file/d/1mNE6TL-yl94w3UZLThuWKlr-NbobO99z/view?usp=drive_link" class="btn btn-primary py-4 px-5">Download CV</a></p> -->
-					<!--<p><a href="https://drive.google.com/file/d/1IFEFmQ9rtRhRuWX8ErtRMIyO5dliait3/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV </a></p> -->
-					<p><a href="https://drive.google.com/file/d/1IFEFmQ9rtRhRuWX8ErtRMIyO5dliait3/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV </a></p>
-    			</div>
-    		</div>
-
-    	</div>
+        <figure class="hero-media reveal">
+          <picture><source srcset="assets/images/nhat_1.webp" type="image/webp"><img src="assets/images/nhat_1.png" width="577" height="713" alt="Portrait of Minh Nhat in a dark suit, smiling" fetchpriority="high"></picture>
+        </figure>
+      </div>
     </section>
 
-   
-
-    <section class="ftco-section" id="project-section">
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about-section" aria-labelledby="about-title">
       <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
-          </div>
+        <div class="about-intro">
+          <figure class="about-photo reveal">
+            <span class="about-photo-clip">
+              <picture><source srcset="assets/images/about_me.webp" type="image/webp"><img src="assets/images/about_me.png" width="1024" height="1024" loading="lazy" alt="Dang Thanh Minh Nhat"></picture>
+            </span>
+          </figure>
+          <header class="section-head reveal">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">About Me</h2>
+            <p class="lead">Analytics Engineer with 3.5 years of experience across real estate, e-commerce, tech and BPO, currently at
+              Savills Vietnam building Power BI semantic models and AI-assisted workflows on SQL, Power BI and Python.
+              I turn complex datasets into trusted data models, automated reporting and forecasts that cut manual workload
+              and support data-led decisions.</p>
+          </header>
         </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/DengQing/SQL_Music_Store/blob/main/Music_Store_Query.sql" class="block-20 zoom-effect" style="background-image: url('images/Proj1_Music.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
 
-                <h3 class="heading"><a href="https://github.com/DengQing/SQL_Music_Store/blob/main/Music_Store_Query.sql">Digital Music Store Data Analysis using SQL</a></h3>
-                <p>Analyzed music store data using advanced SQL queires to identify gaps and increase the business growth.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://www.kaggle.com/code/nhatminhdang/airbnb-preprocessing-eda" class="block-20 zoom-effect" style="background-image: url('images/project_2_airbnb.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://www.kaggle.com/code/nhatminhdang/airbnb-preprocessing-eda">Data Analysis using Python Project for Beginners</a></h3>
-                <p>Perform exploratory data analysis on Airbnb data using Python to improve business model development.</p>
-              </div>
-            </div>
+        <div class="about-grid">
+          <div class="about-profile reveal">
+            <dl class="facts">
+              <div><dt>Name</dt><dd>Dang Thanh Minh Nhat</dd></div>
+              <div><dt>Job Role</dt><dd>Analytics Engineer I</dd></div>
+              <div><dt>Experience</dt><dd>3.5 Years</dd></div>
+              <div><dt>Address</dt><dd>Ho Chi Minh City, Viet Nam</dd></div>
+            </dl>
           </div>
 
+          <div class="about-details">
+            <dl class="facts facts--wide reveal">
+              <div><dt>Profile</dt><dd>Analytics Engineering &amp; Business Intelligence</dd></div>
+              <div><dt>Domain</dt><dd>Real Estate, E-commerce, Tech, BPO &amp; FMCG</dd></div>
+              <div><dt>Education</dt><dd>Bachelor of Business Administration</dd></div>
+              <div><dt>Language</dt><dd>Vietnamese &amp; English</dd></div>
+              <div><dt>BI Tools</dt><dd>Power BI (DAX, Power Query, semantic models), SQL, Excel &amp; Microsoft Fabric</dd></div>
+              <div><dt>Other Skills</dt><dd>Python, Power Automate, Copilot Studio, SharePoint, Git, Jira, BRD/SRS &amp; Figma</dd></div>
+              <div><dt>Interest</dt><dd>Traveling, Travel Photography, Teaching</dd></div>
+            </dl>
 
-		  <!--Muon them du an thi them o day-->
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/DengQing/Power-BI-Project/blob/main/project_pizza.png" class="block-20 zoom-effect" style="background-image: url('images/project_3_pizza.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/DengQing/Power-BI-Project/blob/main/project_pizza.png">Power BI Sales dashboard Project for Beginners</a></h3>
-                <p>Designed a Power BI dashboard for Plato Pizza to track and analyze the online sales data.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://www.kaggle.com/code/nhatminhdang/udemy-visualize-data-analysis" class="block-20 zoom-effect" style="background-image: url('images/project_4_udemy.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://www.kaggle.com/code/nhatminhdang/udemy-visualize-data-analysis">Data Anlysis - Udemy</a></h3>
-				  <p>Udemy data analysis offers insights into learner engagement, course popularity, and trends to optimize educational content and user experience.</p>
-				</div>
-			  </div>
-			</div>
-
-			<!-- <div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://www.kaggle.com/code/nhatminhdang/udemy-visualize-data-analysis" class="block-20 zoom-effect" style="background-image: url('images/project_4_udemy.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://www.kaggle.com/code/nhatminhdang/udemy-visualize-data-analysis">Data Anlysis - Udemy</a></h3>
-				  <p>Udemy data analysis offers insights into learner engagement, course popularity, and trends to optimize educational content and user experience.</p>
-				</div>
-			  </div>
-			</div> -->
-
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://www.kaggle.com/code/nhatminhdang/eda-machine-learning-titanic-from-disaster" class="block-20 zoom-effect" style="background-image: url('images/proj_5_titanic.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://www.kaggle.com/code/nhatminhdang/eda-machine-learning-titanic-from-disaster">Machine Learning - Titanic</a></h3>
-				  <p>The machine learning model for the Titanic project involves preprocessing data, selecting features, choosing an algorithm, 
-					training the model on passenger information, validating its performance, and using it to predict survival outcomes for Titanic passengers.</p>
-				</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="6">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="350">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="100">0</strong>
-                <span>Cups of coffee</span>
-              </div>
+            <div class="about-cta reveal">
+              <p class="about-count"><strong>20+</strong> Projects completed</p>
+              <a class="btn btn-primary" href="https://www.linkedin.com/in/nhatdang3009/">LinkedIn</a>
             </div>
           </div>
         </div>
       </div>
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/DengQing" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
+    </section>
 
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+    <!-- ============ SKILLS / EXPERTISE ============
+         Small cards with original animated SVG illustrations (CSS keyframes in site.css §9b).
+         Animations run only while the grid is on screen and are off under reduced motion. -->
+    <section class="section section--sunken" id="skills-section" aria-labelledby="skills-title">
       <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
+        <header class="section-head reveal">
+          <p class="eyebrow">Expertise</p>
+          <h2 id="skills-title">Skills &amp; <span class="marker">Expertise</span></h2>
+          <p class="lead">What I bring to a team, from AI-assisted workflows to the data models and dashboards behind everyday decisions.</p>
+        </header>
+
+        <ul class="xp-grid reveal stagger" data-xp>
+          <!-- 1 AI Consulting: rising curve, milestones pop, spark at the top -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <path class="ln dim" d="M20 104H220"/>
+                <path class="ln dim dash" d="M100 104V66M170 104V40"/>
+                <path class="ln acc a-draw" pathLength="1" d="M24 92C60 90 70 70 100 66S150 50 170 40S204 26 212 22"/>
+                <circle class="node a-pop d1" cx="24" cy="92" r="5"/>
+                <circle class="node a-pop d2" cx="100" cy="66" r="5"/>
+                <circle class="node a-pop d3" cx="170" cy="40" r="5"/>
+                <circle class="ring a-ring" cx="212" cy="22" r="13"/>
+                <g transform="translate(212 22)"><path class="fill-acc a-spark" d="M0-9C1-3 3-1 9 0C3 1 1 3 0 9C-1 3-3 1-9 0C-3-1-1-3 0-9Z"/></g>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">AI</p>
+              <h3>AI Consulting</h3>
+              <p>Find where AI fits into real workflows, size the impact, and lay out a practical roadmap from pilot to rollout.</p>
+            </div>
+          </article></li>
+
+          <!-- 2 AI Automation: data → AI → done, a token travels the flow -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <path class="ln dim" d="M70 56H98M142 56H170"/>
+                <path class="ln dim dash a-flow" d="M192 82C192 108 48 108 48 82"/>
+                <rect class="box" x="26" y="34" width="44" height="44" rx="10"/>
+                <path class="ln mid" d="M36 46H60M36 56H60M36 66H60M46 46V68"/>
+                <rect class="box-acc a-glow" x="98" y="34" width="44" height="44" rx="10"/>
+                <path class="fill-ink" transform="translate(120 56)" d="M0-11C1-4 4-1 11 0C4 1 1 4 0 11C-1 4-4 1-11 0C-4-1-1-4 0-11Z"/>
+                <rect class="box a-done" x="170" y="34" width="44" height="44" rx="10"/>
+                <path class="ln acc a-check" pathLength="1" d="M182 57l7 7 14-15"/>
+                <circle class="fill-acc a-token" cx="72" cy="56" r="4"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">AI</p>
+              <h3>AI Automation</h3>
+              <p>AI-assisted workflows that take over repetitive reporting, data entry and follow-ups, giving hours back every week.</p>
+            </div>
+          </article></li>
+
+          <!-- 3 Data Crawling: a page is scanned, rows land in a table -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <rect class="box" x="16" y="14" width="104" height="92" rx="8"/>
+                <path class="ln dim" d="M16 28H120"/>
+                <circle class="fill-dim" cx="25" cy="21" r="2"/><circle class="fill-dim" cx="32" cy="21" r="2"/><circle class="fill-dim" cx="39" cy="21" r="2"/>
+                <path class="ln mid" d="M28 42H96M28 54H108M28 66H84M28 78H102M28 90H90"/>
+                <rect class="fill-acc a-scan" x="20" y="36" width="96" height="2" rx="1"/>
+                <path class="ln acc a-arrow" d="M128 60H142M137 55l5 5-5 5"/>
+                <rect class="box" x="150" y="24" width="74" height="72" rx="6"/>
+                <rect class="fill-dim" x="150" y="24" width="74" height="14" rx="6"/>
+                <rect class="row a-row r1" x="156" y="44" width="62" height="8" rx="2"/>
+                <rect class="row a-row r2" x="156" y="58" width="62" height="8" rx="2"/>
+                <rect class="row a-row r3" x="156" y="72" width="62" height="8" rx="2"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">Data</p>
+              <h3>Data Crawling</h3>
+              <p>Python scrapers that collect data from websites and APIs, then clean and schedule it into ready-to-use datasets.</p>
+            </div>
+          </article></li>
+
+          <!-- 4 Power BI: bars rise against a target line -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <path class="ln dim" d="M24 104H216"/>
+                <rect class="bar a-bar b1" x="36" y="62" width="22" height="42" rx="3"/>
+                <rect class="bar a-bar b2" x="72" y="48" width="22" height="56" rx="3"/>
+                <rect class="bar a-bar b3" x="108" y="56" width="22" height="48" rx="3"/>
+                <rect class="bar a-bar b4" x="144" y="36" width="22" height="68" rx="3"/>
+                <rect class="bar-acc a-bar b5" x="180" y="22" width="22" height="82" rx="3"/>
+                <path class="ln acc dash" d="M24 30H216"/>
+                <rect class="box" x="24" y="12" width="58" height="22" rx="6"/>
+                <path class="ln acc" d="M32 27l7-6 6 4 8-8"/>
+                <path class="ln mid" d="M60 20H74M60 26H70"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">BI · Advanced</p>
+              <h3>Power BI</h3>
+              <p>Star-schema models, DAX measures and interactive dashboards that turn raw data into clear, trusted decisions.</p>
+            </div>
+          </article></li>
+
+          <!-- 5 Excel: cursor walks the grid, a column fills in -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <rect class="box" x="20" y="12" width="200" height="18" rx="4"/>
+                <text class="fx" x="28" y="25">fx</text>
+                <path class="ln mid" d="M48 21H118"/>
+                <rect class="fill-dim" x="20" y="36" width="200" height="16"/>
+                <path class="ln dim" d="M20 36H220M20 52H220M20 68H220M20 84H220M20 100H220M20 36V100M60 36V100M100 36V100M140 36V100M180 36V100M220 36V100"/>
+                <rect class="cell a-fill f1" x="181" y="53" width="38" height="14"/>
+                <rect class="cell a-fill f2" x="181" y="69" width="38" height="14"/>
+                <rect class="cell a-fill f3" x="181" y="85" width="38" height="14"/>
+                <rect class="cursor a-cursor" x="20" y="52" width="40" height="16"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">Spreadsheet · Advanced</p>
+              <h3>Excel</h3>
+              <p>Power Query, PivotTables, dynamic arrays and lookup formulas for fast, reliable analysis and reporting.</p>
+            </div>
+          </article></li>
+
+          <!-- 6 SQL & Data Modeling: related tables, keys flow along joins -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <path class="ln acc dash a-flow" d="M82 48C120 48 120 30 158 30M82 70C120 70 120 90 158 90"/>
+                <rect class="box" x="18" y="22" width="64" height="78" rx="6"/>
+                <rect class="fill-acc-soft" x="18" y="22" width="64" height="16" rx="6"/>
+                <path class="ln mid" d="M28 48H70M28 60H64M28 72H70M28 84H58"/>
+                <rect class="box" x="158" y="10" width="64" height="44" rx="6"/>
+                <rect class="fill-dim" x="158" y="10" width="64" height="14" rx="6"/>
+                <path class="ln mid" d="M168 34H208M168 44H198"/>
+                <rect class="box" x="158" y="66" width="64" height="44" rx="6"/>
+                <rect class="fill-dim" x="158" y="66" width="64" height="14" rx="6"/>
+                <path class="ln mid" d="M168 90H206M168 100H194"/>
+                <circle class="fill-acc a-key" cx="82" cy="48" r="3.5"/>
+                <circle class="fill-acc a-key k2" cx="82" cy="70" r="3.5"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">Data</p>
+              <h3>SQL &amp; Data Modeling</h3>
+              <p>Query, join and transform data at scale; design clean models and ETL steps that keep every metric consistent.</p>
+            </div>
+          </article></li>
+
+          <!-- 7 Python Analytics: code types itself, a chart draws -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <rect class="box" x="16" y="14" width="128" height="92" rx="8"/>
+                <path class="ln acc" d="M26 30l-4 4 4 4M134 30l4 4-4 4" transform="translate(4 -6)"/>
+                <path class="ln acc a-type t1" pathLength="1" d="M30 44H92"/>
+                <path class="ln mid a-type t2" pathLength="1" d="M42 58H120"/>
+                <path class="ln mid a-type t3" pathLength="1" d="M42 72H104"/>
+                <path class="ln acc a-type t4" pathLength="1" d="M30 86H78"/>
+                <rect class="box" x="154" y="30" width="70" height="60" rx="6"/>
+                <path class="ln acc a-draw" pathLength="1" d="M162 78L178 62L192 70L214 44"/>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">Code</p>
+              <h3>Python Analytics</h3>
+              <p>pandas, visualisation and machine learning basics for EDA, forecasting and repeatable analysis.</p>
+            </div>
+          </article></li>
+
+          <!-- 8 Market Research: a lens sweeps a scatter of signals -->
+          <li><article class="xp-card">
+            <div class="xp-art" aria-hidden="true">
+              <svg viewBox="0 0 240 120">
+                <path class="ln dim" d="M24 104H216M24 104V14"/>
+                <path class="ln acc dash" d="M32 96L208 24"/>
+                <g class="fill-mid">
+                  <circle cx="44" cy="88" r="3"/><circle cx="62" cy="78" r="3"/><circle cx="76" cy="90" r="3"/><circle cx="92" cy="70" r="3"/>
+                  <circle cx="112" cy="74" r="3"/><circle cx="126" cy="56" r="3"/><circle cx="146" cy="60" r="3"/><circle cx="160" cy="42" r="3"/>
+                  <circle cx="178" cy="48" r="3"/><circle cx="196" cy="30" r="3"/><circle cx="104" cy="92" r="3"/><circle cx="170" cy="70" r="3"/>
+                </g>
+                <g class="a-lens">
+                  <circle class="lens" cx="92" cy="66" r="16"/>
+                  <path class="ln acc" d="M104 78l12 12"/>
+                </g>
+              </svg>
+            </div>
+            <div class="xp-body">
+              <p class="xp-kicker">Insight</p>
+              <h3>Market Research</h3>
+              <p>Customer behaviour, survey and competitor analysis that turns market signals into clear recommendations.</p>
+            </div>
+          </article></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ RESUME (timeline) ============ -->
+    <section class="section" id="resume-section" aria-labelledby="resume-title">
+      <div class="container">
+        <!-- Featured training beside the Resume intro. Status "Course" = course completed; switch to
+             "Certified" only after the exam is passed. -->
+        <div class="resume-top">
+        <header class="section-head reveal">
+          <p class="eyebrow">Resume</p>
+          <h2 id="resume-title">Resume</h2>
+          <p class="lead">3.5 years turning operational data into trusted models, automated reports and forecasts: from workforce planning in BPO and marketplace growth at Grab to real estate BI at Savills.</p>
+        </header>
+          <aside class="cert-featured reveal" aria-labelledby="cert-featured-title">
+            <p class="eyebrow" id="cert-featured-title">Featured training</p>
+            <ul class="cert-grid">
+            <li class="cert-card">
+              <svg class="cert-issuer" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h8.5v8.5H1zM10.5 1H19v8.5h-8.5zM1 10.5h8.5V19H1zM10.5 10.5H19V19h-8.5z"/></svg>
+              <div class="cert-text">
+                <p class="cert-code">PL-300 <span class="cert-status">Course</span></p>
+                <p class="cert-name">Power BI Data Analyst</p>
+                <p class="cert-meta">Microsoft · 2023</p>
+              </div>
+            </li>
+            <li class="cert-card">
+              <svg class="cert-issuer" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h8.5v8.5H1zM10.5 1H19v8.5h-8.5zM1 10.5h8.5V19H1zM10.5 10.5H19V19h-8.5z"/></svg>
+              <div class="cert-text">
+                <p class="cert-code">AI-901 <span class="cert-status">Course</span></p>
+                <p class="cert-name">AI course</p>
+                <p class="cert-meta">Microsoft · 2026</p>
+              </div>
+            </li>
+            <li class="cert-card">
+              <svg class="cert-issuer" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h8.5v8.5H1zM10.5 1H19v8.5h-8.5zM1 10.5h8.5V19H1zM10.5 10.5H19V19h-8.5z"/></svg>
+              <div class="cert-text">
+                <p class="cert-code">PL-600 <span class="cert-status">Course</span></p>
+                <p class="cert-name">Power Platform Solution Architect</p>
+                <p class="cert-meta">Microsoft · 2026</p>
+              </div>
+            </li>
+            <li class="cert-card">
+              <svg class="cert-issuer" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h8.5v8.5H1zM10.5 1H19v8.5h-8.5zM1 10.5h8.5V19H1zM10.5 10.5H19V19h-8.5z"/></svg>
+              <div class="cert-text">
+                <p class="cert-code">PL-900 <span class="cert-status">Course</span></p>
+                <p class="cert-name">Power Platform Fundamentals</p>
+                <p class="cert-meta">Microsoft · 2026</p>
+              </div>
+            </li>
+            </ul>
+            <a class="link cert-more" href="#certs-section">All certifications &amp; training ↓</a>
+          </aside>
         </div>
 
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Ho Chi Minh, Viet Nam</p>
-	          </div>
+        <p class="timeline-legend reveal"><span class="tag">Experience</span> <span class="tag tag--muted">Education</span></p>
+        <ol class="timeline">
+          <li class="timeline-item reveal" data-kind="education">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Education: </span><time datetime="2019">2019</time> – <time datetime="2023">2023</time></p>
+              <h3 class="tl-org"><span class="org-logo org-logo--mark" aria-hidden="true" style="--logo-ratio: 1.0; --logo-h: 34px; -webkit-mask-image: url(assets/logos/ufm-mono.png); mask-image: url(assets/logos/ufm-mono.png)"></span><span class="org-name">University of Finance – Marketing</span></h3>
+              <p class="tl-role">Bachelor of Business Administration</p>
+              <p class="tl-body">Grade: 3.31/4.00</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal" data-kind="experience">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Experience: </span><time datetime="2023-03">Mar 2023</time> – <time datetime="2023-09">Sep 2023</time></p>
+              <h3 class="tl-org"><span class="org-logo" role="img" aria-label="FPT Software" style="--logo-ratio: 3.22; --logo-h: 30px; -webkit-mask-image: url(assets/logos/fpt-software-mono.png); mask-image: url(assets/logos/fpt-software-mono.png)"></span></h3>
+              <p class="tl-role">Data Analyst – OJT</p>
+              <p class="tl-body tl-blurb">FPT Software is a leading global technology company providing IT services, digital transformation solutions, and outsourcing services to businesses worldwide.</p>
+              <ul class="tl-list">
+                <li>Contributed to 2 key projects in the Automotive and FMCG domains, achieving a 92% completion rate with consistent timeline delivery.</li>
+                <li>Merged raw data with master tables, applying SQL joins and logic filters, which led to an 80% reduction in data entry errors.</li>
+                <li>Developed internal standards for data modeling and documentation, enhancing analysis efficiency by 20% across teams.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline-item reveal" data-kind="education">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Education: </span><time datetime="2023">2023</time> – <time datetime="2024">2024</time></p>
+              <h3 class="tl-org"><span class="org-logo org-logo--mark" aria-hidden="true" style="--logo-ratio: 0.9; --logo-h: 34px; -webkit-mask-image: url(assets/logos/unigap-mono.png); mask-image: url(assets/logos/unigap-mono.png)"></span><span class="org-name">Unigap</span></h3>
+              <p class="tl-role">Certificate of Data Analytics · Unigap Training Course In Vietnam</p>
+              <p class="tl-body">Grade: First class distinction.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal" data-kind="experience">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Experience: </span><time datetime="2023-10">Oct 2023</time> – <time datetime="2024-04">Apr 2024</time></p>
+              <h3 class="tl-org"><span class="org-logo" role="img" aria-label="Transcosmos Vietnam" style="--logo-ratio: 2.94; --logo-h: 32px; -webkit-mask-image: url(assets/logos/transcosmos-mono.png); mask-image: url(assets/logos/transcosmos-mono.png)"></span></h3>
+              <p class="tl-role">Data Analyst</p>
+              <p class="tl-body tl-blurb">Transcosmos Vietnam is a subsidiary of the Transcosmos Inc., a global outsourcing company, offering a range of services including customer support, digital marketing, and IT outsourcing solutions to clients in Vietnam and beyond.</p>
+              <ul class="tl-list">
+                <li>Forecasted inbound volume and workloads using historical data trends, resulting in 90% forecast accuracy that improved manpower planning.</li>
+                <li>Built KPI ranking and TL dashboards in Excel, SQL and Power BI, achieving 95% accuracy in performance evaluation and making managerial reviews 30% faster.</li>
+                <li>Conducted data analysis on employee turnover using Excel and internal HR data, implementing strategies that reduced attrition by 25% in 3 months.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline-item reveal" data-kind="experience">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Experience: </span><time datetime="2024-05">May 2024</time> – <time datetime="2026-05">May 2026</time></p>
+              <h3 class="tl-org"><span class="org-logo" role="img" aria-label="Grab" style="--logo-ratio: 2.82; --logo-h: 26px; -webkit-mask-image: url(assets/logos/grab-mono.png); mask-image: url(assets/logos/grab-mono.png)"></span></h3>
+              <p class="tl-role">Marketplace Growth Specialist</p>
+              <p class="tl-body tl-blurb">Grab is Southeast Asia’s leading super app, providing transport, food, and digital payment services across 8 countries, with a mission to improve daily convenience and drive financial inclusion.</p>
+              <ul class="tl-list">
+                <li>Set up and optimized campaigns with the Growth and Marketing teams, resulting in 12% MoM order growth and improved ROAS.</li>
+                <li>Built and maintained Power BI dashboards and automated KPI reports, cutting manual reporting time by 60% (weekly GrabMart reporting by 40%).</li>
+                <li>Investigated data anomalies with SQL, working cross-functionally with Ops, Tech and Marketing to resolve issues within 24 hours.</li>
+                <li>Collaborated with Data Scientists to manage and troubleshoot daily ETL processes, ensuring 99% data accuracy across reporting pipelines.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline-item is-current reveal" data-kind="experience">
+            <article class="tl-card">
+              <p class="tl-date"><span class="sr-only">Experience: </span><time datetime="2026-05">May 2026</time> – Present</p>
+              <h3 class="tl-org"><span class="org-logo" role="img" aria-label="Savills" style="--logo-ratio: 2.98; --logo-h: 22px; -webkit-mask-image: url(assets/logos/savills-mono.png); mask-image: url(assets/logos/savills-mono.png)"></span><span class="org-suffix">Vietnam</span></h3>
+              <p class="tl-role">Analytics Engineer</p>
+              <p class="tl-body tl-blurb">Savills is a global real estate services provider listed on the London Stock Exchange, offering advisory, research, valuation and property management services in Vietnam.</p>
+              <h4 class="tl-sub">Power BI Developer</h4>
+              <ul class="tl-list">
+                <li>Build Power BI semantic models unifying property, market and contract data into one trusted source.</li>
+                <li>Deliver quarterly client reports on scheduled refresh, cutting preparation time by ~60%.</li>
+                <li>Track contract deadlines in Power BI so no key date is missed.</li>
+                <li>Maintain the S22M Power BI reporting system and support its roll-forward to S27M.</li>
+              </ul>
+              <h4 class="tl-sub">AI &amp; Automation</h4>
+              <ul class="tl-list">
+                <li>Build AI workflows with Copilot Studio, Microsoft 365 Copilot, Power Automate and Python to extract and validate leasing data.</li>
+                <li>Automated recurring reports and data checks, cutting manual hours by ~40%.</li>
+                <li>Built team WFH &amp; leave tracking (Power Automate, SharePoint List, Power BI).</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+
+        <div class="section-foot reveal">
+          <a class="btn btn-primary btn-lg" href="https://drive.google.com/file/d/1SJHwd9_6Qhz3dosIJrnzWedL1u-1zfvN/view?usp=sharing">Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS & TRAINING (tier 2, tabbed) ============ -->
+    <section class="section section--tight" id="certs-section" aria-labelledby="certs-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Training</p>
+          <h2 id="certs-title">Certifications &amp; Training</h2>
+          <p class="lead">Short courses I take alongside work, for my main data track and for freelance projects in other fields.</p>
+        </header>
+
+        <div class="tabs reveal" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Certification areas">
+            <button class="tab" role="tab" type="button" id="tab-data" aria-controls="panel-data" aria-selected="true">Data &amp; BI</button>
+            <button class="tab" role="tab" type="button" id="tab-finance" aria-controls="panel-finance" aria-selected="false" tabindex="-1">Finance &amp; Banking</button>
+            <!-- Sales & Marketing tab hidden until it has content
+            <button class="tab" role="tab" type="button" id="tab-sales" aria-controls="panel-sales" aria-selected="false" tabindex="-1">Sales &amp; Marketing</button> -->
           </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://0101010101">+ (84) 903 679 293</a></p>
-	          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-data" aria-labelledby="tab-data" tabindex="0">
+            <ul class="cert-list">
+              <li><span class="cl-name">Power BI Data Analyst (PL-300)</span><span class="cl-issuer">Microsoft · FPT Software</span><span class="cl-year">2023</span><span class="cert-status">Course</span></li>
+              <li><span class="cl-name">Power Platform Solution Architect (PL-600)</span><span class="cl-issuer">Microsoft</span><span class="cl-year">2026</span><span class="cert-status">Course</span></li>
+              <li><span class="cl-name">Power Platform Fundamentals (PL-900)</span><span class="cl-issuer">Microsoft</span><span class="cl-year">2026</span><span class="cert-status">Course</span></li>
+              <li><span class="cl-name">AI-901</span><span class="cl-issuer">Microsoft · Savills</span><span class="cl-year">2026</span><span class="cert-status">Course</span></li>
+            </ul>
           </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:info@yoursite.com">minhnhatthanhdang@gmail.com</a></p>
-	          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-finance" aria-labelledby="tab-finance" tabindex="0" hidden>
+            <ul class="cert-list">
+              <li><span class="cl-name">Banking operations training: cards, customer services &amp; core banking systems</span><span class="cl-issuer">Short-term training</span><span class="cl-year">—</span><span class="cert-status">Course</span></li>
+            </ul>
           </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="#">Resumelink</a></p>
-	          </div>
+          <!--
+          <div class="tab-panel" role="tabpanel" id="panel-sales" aria-labelledby="tab-sales" tabindex="0" hidden>
+            <p class="cert-empty">Draft: sales, marketing and affiliate courses will be listed here.</p>
           </div>
+          -->
+        </div>
+      </div>
+    </section>
 
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://docs.google.com/forms/d/e/1FAIpQLSe8P_4Xi4nctfXKrO8zAfZhgFijN4p4JzZN4EwR22mJkXVxpw/viewform" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/nhatdang3009/"><span class="icon-linkedin"></span></a></li>  
-					  <!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-twitter"></span></a></li> -->
-					  <li class="ftco-animate"><a href="https://www.facebook.com/profile.php?id=100007461933159&locale=vi_VN"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/nhatdang_3009/"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--sunken" id="project-section" aria-labelledby="project-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 id="project-title">Projects</h2>
+          <p class="lead">Client and company work first, then self-initiated practice projects on SQL, Python, Power BI and ML.</p>
+        </header>
 
+        <h3 class="project-group reveal">Professional projects</h3>
+        <ul class="project-grid project-grid--work reveal stagger">
+          <li>
+            <article class="project-card project-card--work">
+              <div class="project-body">
+                <p class="tag">FPT Software · Data Analyst &amp; Business Analyst</p>
+                <h4>Unilever Planning System</h4>
+                <p>Developed SQL-based queries and Power BI templates to support demand forecasting aligned with Unilever's promotion calendar. Drafted BRDs and worked with stakeholders so technical outputs matched business logic, reducing planning delays by 25%.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card project-card--work">
+              <div class="project-body">
+                <p class="tag">Xelex Group · Business Analyst</p>
+                <h4>Customer Service Website</h4>
+                <p>Designed end-to-end business flows and user journeys in Draw.io and wrote detailed SRS documentation. Built UI prototypes in Figma, improving cross-team understanding and accelerating product development by 30%.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
 
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
+        <h3 class="project-group reveal">Practice projects</h3>
 
+        <ul class="project-grid reveal stagger">
+          <li>
+            <article class="project-card">
+              <div class="project-thumb"><picture><source srcset="assets/images/Proj1_Music.webp" type="image/webp"><img src="assets/images/Proj1_Music.jpg" width="1280" height="720" loading="lazy" alt=""></picture></div>
+              <div class="project-body">
+                <p class="tag">SQL</p>
+                <h4><a class="project-link" href="https://github.com/DengQing/SQL_Music_Store/blob/main/Music_Store_Query.sql">Digital Music Store Analysis with SQL</a></h4>
+                <p>Analyzed music store data using advanced SQL queries to identify gaps and increase the business growth.</p>
+                <svg class="icon project-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-thumb"><picture><source srcset="assets/images/project_2_airbnb.webp" type="image/webp"><img src="assets/images/project_2_airbnb.jpg" width="774" height="447" loading="lazy" alt=""></picture></div>
+              <div class="project-body">
+                <p class="tag">Python</p>
+                <h4><a class="project-link" href="https://www.kaggle.com/code/nhatminhdang/airbnb-preprocessing-eda">Airbnb Exploratory Data Analysis with Python</a></h4>
+                <p>Perform exploratory data analysis on Airbnb data using Python to improve business model development.</p>
+                <svg class="icon project-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-thumb"><picture><source srcset="assets/images/project_3_pizza.webp" type="image/webp"><img src="assets/images/project_3_pizza.jpg" width="1200" height="800" loading="lazy" alt=""></picture></div>
+              <div class="project-body">
+                <p class="tag">Power BI</p>
+                <h4><a class="project-link" href="https://github.com/DengQing/Power-BI-Project/blob/main/project_pizza.png">Plato Pizza Sales Dashboard in Power BI</a></h4>
+                <p>Designed a Power BI dashboard for Plato Pizza to track and analyze the online sales data.</p>
+                <svg class="icon project-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-thumb"><picture><source srcset="assets/images/project_4_udemy.webp" type="image/webp"><img src="assets/images/project_4_udemy.jpg" width="355" height="142" loading="lazy" alt=""></picture></div>
+              <div class="project-body">
+                <p class="tag">Python</p>
+                <h4><a class="project-link" href="https://www.kaggle.com/code/nhatminhdang/udemy-visualize-data-analysis">Udemy Course Data Analysis with Python</a></h4>
+                <p>Udemy data analysis offers insights into learner engagement, course popularity, and trends to optimize educational content and user experience.</p>
+                <svg class="icon project-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-thumb"><picture><source srcset="assets/images/proj_5_titanic.webp" type="image/webp"><img src="assets/images/proj_5_titanic.jpg" width="500" height="312" loading="lazy" alt=""></picture></div>
+              <div class="project-body">
+                <p class="tag">Machine Learning</p>
+                <h4><a class="project-link" href="https://www.kaggle.com/code/nhatminhdang/eda-machine-learning-titanic-from-disaster">Titanic Survival Prediction</a></h4>
+                <p>End-to-end machine learning on passenger data: preprocessing, feature selection, model training and validation to predict survival.</p>
+                <svg class="icon project-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+    <!-- ============ NUMBERS + GITHUB ============ -->
+    <section class="section section--tight" id="section-counter" aria-label="Highlights">
+      <div class="container">
+        <ul class="stats reveal stagger" data-stats>
+          <li><span class="stat-num" data-count="3.5">3.5</span><span class="stat-label">Years in data roles</span></li>
+          <li><span class="stat-num" data-count="4">4</span><span class="stat-label">Companies across 4 industries</span></li>
+          <li><span class="stat-num" data-count="60" data-prefix="~" data-suffix="%">~60%</span><span class="stat-label">Less report preparation time at Savills</span></li>
+          <li><span class="stat-num" data-count="99" data-suffix="%">99%</span><span class="stat-label">Data accuracy across Grab reporting pipelines</span></li>
+        </ul>
 
+        <div class="cta-band reveal">
+          <h2>More projects on <span class="marker">Github</span></h2>
+          <p>I love to solve business problems &amp; uncover hidden data stories</p>
+          <a class="btn btn-primary" href="https://github.com/DengQing">GitHub</a>
+        </div>
+      </div>
+    </section>
 
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--sunken" id="contact-section" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Contact Me</h2>
+          <p class="lead">Below are the details to reach out to me!</p>
+        </header>
+
+        <div class="contact-grid">
+          <ul class="contact-list reveal stagger">
+            <li><span class="contact-label">Address</span><span class="contact-value">Ho Chi Minh City, Viet Nam</span></li>
+            <li><span class="contact-label">Contact Number</span><a class="contact-value link" href="tel:+84903679293">+ (84) 903 679 293</a></li>
+            <li><span class="contact-label">Email Address</span><a class="contact-value link" href="mailto:minhnhatthanhdang@gmail.com">minhnhatthanhdang@gmail.com</a></li>
+            <li><span class="contact-label">Download Resume</span><a class="contact-value link" href="https://drive.google.com/file/d/1SJHwd9_6Qhz3dosIJrnzWedL1u-1zfvN/view?usp=sharing">Resume link</a></li>
+          </ul>
+
+          <div class="contact-card reveal">
+            <h3>Have a <span class="marker">Question?</span></h3>
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe8P_4Xi4nctfXKrO8zAfZhgFijN4p4JzZN4EwR22mJkXVxpw/viewform">Click Here</a>
+            <div class="social">
+              <p class="social-label">Find me on</p>
+              <ul class="social-list">
+                <li><a class="icon-btn" href="https://www.linkedin.com/in/nhatdang3009/" aria-label="LinkedIn">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.facebook.com/profile.php?id=100007461933159&amp;locale=vi_VN" aria-label="Facebook">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.instagram.com/nhatdang_3009/" aria-label="Instagram">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Copyright &copy; <span data-year>2026</span> All rights reserved | This template is made with <span aria-hidden="true" class="heart">♥</span><span class="sr-only">love</span> by <a class="link" href="https://colorlib.com" target="_blank" rel="noopener">Colorlib</a></p>
+      <a class="link back-top" href="#home-section">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
 </html>

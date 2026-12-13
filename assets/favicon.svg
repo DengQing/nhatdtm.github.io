@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Placeholder monogram "N": navy tile (band-bg), amber letter (accent) -->
+  <rect width="64" height="64" rx="14" fill="#0f2038"/>
+  <path d="M18 48V16h5.5L41 39.5V16h5v32h-5.5L23 24.5V48z" fill="#ffbd39"/>
+</svg>
